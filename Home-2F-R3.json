@@ -1,0 +1,1004 @@
+{
+  "boxes": {
+    "StairAttic": [
+      3.984,
+      -3.4705,
+      5.225,
+      -0.2055
+    ],
+    "Library": [
+      -1.815,
+      -3.628,
+      1.815,
+      -2.283
+    ],
+    "KitchenSink": [
+      -4.4325,
+      -3.6485,
+      -1.9475,
+      -2.5688
+    ],
+    "KitchenRange": [
+      -5.1875,
+      -3.213,
+      -4.0284,
+      0.327
+    ],
+    "Chair_Sage": [
+      1.804,
+      -3.5681,
+      3.693,
+      -1.6261
+    ],
+    "Lamp_Daisy": [
+      3.2341,
+      -1.75,
+      3.9439,
+      -1.038
+    ],
+    "Table_Breakfast": [
+      1.543,
+      3.2085,
+      4.157,
+      4.0415
+    ],
+    "Stool_A": [
+      1.758,
+      2.999,
+      2.622,
+      3.863
+    ],
+    "Stool_B": [
+      3.078,
+      2.999,
+      3.942,
+      3.863
+    ],
+    "Void": [
+      -5.25,
+      2.6,
+      -3.35,
+      4.15
+    ]
+  },
+  "use": {
+    "Spawn_2F": [
+      -2.65,
+      0,
+      3.25
+    ],
+    "Use_Down1F": [
+      -2.65,
+      0,
+      3.25
+    ],
+    "Turn_Arrival": [
+      -1.68,
+      0,
+      1.45
+    ],
+    "Turn_Center": [
+      0,
+      0.022,
+      0.35
+    ],
+    "Use_Up3F": [
+      4.45,
+      0,
+      0.91
+    ],
+    "Seat_Window": [
+      0,
+      0.53,
+      -2.613
+    ],
+    "Use_Window": [
+      0,
+      0,
+      -1.467
+    ],
+    "Use_Books": [
+      -1.49,
+      0,
+      -1.425
+    ],
+    "Use_Sink": [
+      -3.14,
+      0,
+      -1.73
+    ],
+    "Use_Stove": [
+      -3.27,
+      0,
+      -1.444
+    ],
+    "Use_Prep": [
+      -3.27,
+      0,
+      -0.219
+    ],
+    "Meal_Out": [
+      -4.47,
+      1.011,
+      -0.22
+    ],
+    "Seat_Sage": [
+      2.7045,
+      0.53,
+      -2.2054
+    ],
+    "Use_Sage": [
+      2.4605,
+      0,
+      -0.9366
+    ],
+    "Meal_A": [
+      2.19,
+      1.0235,
+      3.479
+    ],
+    "Meal_B": [
+      3.51,
+      1.0235,
+      3.479
+    ],
+    "Serve_A": [
+      2.19,
+      0,
+      1.195
+    ],
+    "Serve_B": [
+      3.51,
+      0,
+      1.195
+    ],
+    "Seat_A": [
+      2.19,
+      0.53,
+      3.431
+    ],
+    "Use_A": [
+      2.19,
+      0,
+      1.195
+    ],
+    "Seat_B": [
+      3.51,
+      0.53,
+      3.431
+    ],
+    "Use_B": [
+      3.51,
+      0,
+      1.195
+    ],
+    "Meal_Tea": [
+      -4,
+      0.935,
+      6
+    ],
+    "Serve_Tea": [
+      -4,
+      0,
+      7.469
+    ]
+  },
+  "catalog": [
+    {
+      "id": "Chair_Sage",
+      "x": 2.74,
+      "z": -2.39,
+      "yaw": -0.19,
+      "visible": true
+    },
+    {
+      "id": "Lamp_Daisy",
+      "x": 3.589,
+      "z": -1.394,
+      "yaw": 0,
+      "visible": true
+    },
+    {
+      "id": "Table_Breakfast",
+      "x": 2.85,
+      "z": 3.625,
+      "yaw": 0,
+      "visible": true
+    },
+    {
+      "id": "Stool_A",
+      "x": 2.19,
+      "z": 3.431,
+      "yaw": 0,
+      "visible": true
+    },
+    {
+      "id": "Stool_B",
+      "x": 3.5100000000000002,
+      "z": 3.431,
+      "yaw": 0,
+      "visible": true
+    },
+    {
+      "id": "Rug_Meadow",
+      "x": 0,
+      "z": 0.157,
+      "yaw": 0,
+      "visible": true
+    },
+    {
+      "id": "Table_Tea",
+      "x": -4,
+      "z": 6,
+      "yaw": 0,
+      "visible": false
+    },
+    {
+      "id": "Shelf_Pocket",
+      "x": -2,
+      "z": 6,
+      "yaw": 0,
+      "visible": false
+    },
+    {
+      "id": "Plant_Peony",
+      "x": 0,
+      "z": 6,
+      "yaw": 0,
+      "visible": false
+    },
+    {
+      "id": "Basket_Yarn",
+      "x": 1.25,
+      "z": 6,
+      "yaw": 0,
+      "visible": false
+    },
+    {
+      "id": "Lamp_Petal",
+      "x": 2.42,
+      "z": 6,
+      "yaw": 0,
+      "visible": false
+    },
+    {
+      "id": "Linen_Rose",
+      "x": 3.56,
+      "z": 6,
+      "yaw": 0,
+      "visible": false
+    }
+  ],
+  "nodes": [
+    "Scene",
+    "OakFloor",
+    "Rear",
+    "Rear_1",
+    "Rear_2",
+    "Curtain_Rear_West_L",
+    "Curtain_Rear_West_R",
+    "Curtain_Rear_Center_L",
+    "Curtain_Rear_Center_R",
+    "Curtain_Rear_East_L",
+    "Curtain_Rear_East_R",
+    "Facade",
+    "Facade_1",
+    "Facade_2",
+    "Curtain_Front_East_L",
+    "Curtain_Front_East_R",
+    "Curtain_Front_Center_L",
+    "Curtain_Front_Center_R",
+    "Curtain_Front_West_L",
+    "Curtain_Front_West_R",
+    "WestWall",
+    "EastWall",
+    "Ceiling",
+    "Ceiling_1",
+    "Ceiling_2",
+    "StairReturn",
+    "Spawn_2F",
+    "Use_Down1F",
+    "Turn_Arrival",
+    "Turn_Center",
+    "AtticStep_01",
+    "AtticStep_02",
+    "AtticStep_03",
+    "AtticStep_04",
+    "AtticStep_05",
+    "AtticStep_06",
+    "AtticStep_07",
+    "AtticStep_08",
+    "AtticStep_09",
+    "AtticStep_10",
+    "AtticStep_11",
+    "AtticStep_12",
+    "AtticStep_13",
+    "AtticStep_14",
+    "StairAttic",
+    "Use_Up3F",
+    "Library",
+    "Library_1",
+    "Library_2",
+    "Book_Window",
+    "Seat_Window",
+    "Sun_Window",
+    "Use_Window",
+    "Use_Books",
+    "Drawer_Window_L",
+    "Drawer_Window_R",
+    "KitchenSink",
+    "Drawer_Sink_R",
+    "Drawer_Sink_Lower",
+    "Tap_Lever",
+    "Water_Sink",
+    "Water_Hit",
+    "Tap_Stream",
+    "Use_Sink",
+    "KitchenRange",
+    "Drawer_Prep",
+    "Drawer_Prep_Lower",
+    "Pot_Rose",
+    "Use_Stove",
+    "Work_Stove",
+    "Use_Prep",
+    "Work_Prep",
+    "FX_Cook",
+    "Meal_Out",
+    "Scene",
+    "Chair_Sage",
+    "Book_Sage",
+    "Seat_Sage",
+    "Use_Sage",
+    "Lamp_Daisy",
+    "Lamp_Daisy_1",
+    "Lamp_Daisy_2",
+    "Light_Daisy",
+    "Table_Breakfast",
+    "Meal_A",
+    "Meal_B",
+    "Serve_A",
+    "Serve_B",
+    "Stool_A",
+    "Seat_A",
+    "Use_A",
+    "Stool_B",
+    "Seat_B",
+    "Use_B",
+    "Rug_Meadow",
+    "Table_Tea",
+    "Meal_Tea",
+    "Serve_Tea",
+    "Shelf_Pocket",
+    "Plant_Peony",
+    "Basket_Yarn",
+    "Lamp_Petal",
+    "Lamp_Petal_1",
+    "Lamp_Petal_2",
+    "Light_Petal",
+    "Linen_Rose"
+  ],
+  "units": "m • Y up",
+  "seatHeight": 0.53,
+  "stoolActiveZ": 2.43,
+  "clips": {
+    "Curtain_Rear_West_L_Close": {
+      "node": "Curtain_Rear_West_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Rear_West_L_Open": {
+      "node": "Curtain_Rear_West_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Rear_West_R_Close": {
+      "node": "Curtain_Rear_West_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Rear_West_R_Open": {
+      "node": "Curtain_Rear_West_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Rear_Center_L_Close": {
+      "node": "Curtain_Rear_Center_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Rear_Center_L_Open": {
+      "node": "Curtain_Rear_Center_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Rear_Center_R_Close": {
+      "node": "Curtain_Rear_Center_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Rear_Center_R_Open": {
+      "node": "Curtain_Rear_Center_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Rear_East_L_Close": {
+      "node": "Curtain_Rear_East_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Rear_East_L_Open": {
+      "node": "Curtain_Rear_East_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Rear_East_R_Close": {
+      "node": "Curtain_Rear_East_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Rear_East_R_Open": {
+      "node": "Curtain_Rear_East_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Front_East_L_Close": {
+      "node": "Curtain_Front_East_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Front_East_L_Open": {
+      "node": "Curtain_Front_East_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Front_East_R_Close": {
+      "node": "Curtain_Front_East_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Front_East_R_Open": {
+      "node": "Curtain_Front_East_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Front_Center_L_Close": {
+      "node": "Curtain_Front_Center_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Front_Center_L_Open": {
+      "node": "Curtain_Front_Center_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Front_Center_R_Close": {
+      "node": "Curtain_Front_Center_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Front_Center_R_Open": {
+      "node": "Curtain_Front_Center_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Front_West_L_Close": {
+      "node": "Curtain_Front_West_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Front_West_L_Open": {
+      "node": "Curtain_Front_West_L",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Curtain_Front_West_R_Close": {
+      "node": "Curtain_Front_West_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        0
+      ],
+      "to": [
+        1
+      ]
+    },
+    "Curtain_Front_West_R_Open": {
+      "node": "Curtain_Front_West_R",
+      "prop": "morphTargetInfluences",
+      "seconds": 1.13333,
+      "from": [
+        1
+      ],
+      "to": [
+        0
+      ]
+    },
+    "Drawer_Window_L_Open": {
+      "node": "Drawer_Window_L",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -0.5799999833106995,
+        0.18400000035762787,
+        -2.359999895095825
+      ],
+      "to": [
+        -0.5799999833106995,
+        0.18400000035762787,
+        -1.9899998903274536
+      ]
+    },
+    "Drawer_Window_L_Close": {
+      "node": "Drawer_Window_L",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -0.5799999833106995,
+        0.18400000035762787,
+        -1.9899998903274536
+      ],
+      "to": [
+        -0.5799999833106995,
+        0.18400000035762787,
+        -2.359999895095825
+      ]
+    },
+    "Drawer_Window_R_Open": {
+      "node": "Drawer_Window_R",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        0.5799999833106995,
+        0.18400000035762787,
+        -2.359999895095825
+      ],
+      "to": [
+        0.5799999833106995,
+        0.18400000035762787,
+        -1.9899998903274536
+      ]
+    },
+    "Drawer_Window_R_Close": {
+      "node": "Drawer_Window_R",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        0.5799999833106995,
+        0.18400000035762787,
+        -1.9899998903274536
+      ],
+      "to": [
+        0.5799999833106995,
+        0.18400000035762787,
+        -2.359999895095825
+      ]
+    },
+    "Drawer_Sink_R_Open": {
+      "node": "Drawer_Sink_R",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -2.3469998836517334,
+        0.7409999966621399,
+        -2.7149999141693115
+      ],
+      "to": [
+        -2.3469998836517334,
+        0.7409999966621399,
+        -2.3450000286102295
+      ]
+    },
+    "Drawer_Sink_R_Close": {
+      "node": "Drawer_Sink_R",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -2.3469998836517334,
+        0.7409999966621399,
+        -2.3450000286102295
+      ],
+      "to": [
+        -2.3469998836517334,
+        0.7409999966621399,
+        -2.7149999141693115
+      ]
+    },
+    "Drawer_Sink_Lower_Open": {
+      "node": "Drawer_Sink_Lower",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -2.3469998836517334,
+        0.3240000009536743,
+        -2.7149999141693115
+      ],
+      "to": [
+        -2.3469998836517334,
+        0.3240000009536743,
+        -2.3450000286102295
+      ]
+    },
+    "Drawer_Sink_Lower_Close": {
+      "node": "Drawer_Sink_Lower",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -2.3469998836517334,
+        0.3240000009536743,
+        -2.3450000286102295
+      ],
+      "to": [
+        -2.3469998836517334,
+        0.3240000009536743,
+        -2.7149999141693115
+      ]
+    },
+    "Tap_Lever_Open": {
+      "node": "Tap_Lever",
+      "prop": "quaternion",
+      "seconds": 0.3,
+      "from": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "to": [
+        0,
+        0.613116979598999,
+        0,
+        0.7899921536445618
+      ]
+    },
+    "Tap_Lever_Close": {
+      "node": "Tap_Lever",
+      "prop": "quaternion",
+      "seconds": 0.3,
+      "from": [
+        0,
+        0.613116979598999,
+        0,
+        0.7899921536445618
+      ],
+      "to": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "Tap_Stream_On": {
+      "node": "Tap_Stream",
+      "prop": "scale",
+      "seconds": 0.26667,
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Tap_Stream_Off": {
+      "node": "Tap_Stream",
+      "prop": "scale",
+      "seconds": 0.26667,
+      "from": [
+        1,
+        1,
+        1
+      ],
+      "to": [
+        1,
+        0,
+        1
+      ]
+    },
+    "Drawer_Prep_Open": {
+      "node": "Drawer_Prep",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -4.254000186920166,
+        0.7409999966621399,
+        -0.2863333225250244
+      ],
+      "to": [
+        -3.884000301361084,
+        0.7409999966621399,
+        -0.2863333225250244
+      ]
+    },
+    "Drawer_Prep_Close": {
+      "node": "Drawer_Prep",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -3.884000301361084,
+        0.7409999966621399,
+        -0.2863333225250244
+      ],
+      "to": [
+        -4.254000186920166,
+        0.7409999966621399,
+        -0.2863333225250244
+      ]
+    },
+    "Drawer_Prep_Lower_Open": {
+      "node": "Drawer_Prep_Lower",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -4.254000186920166,
+        0.3240000009536743,
+        -0.2863333225250244
+      ],
+      "to": [
+        -3.884000301361084,
+        0.3240000009536743,
+        -0.2863333225250244
+      ]
+    },
+    "Drawer_Prep_Lower_Close": {
+      "node": "Drawer_Prep_Lower",
+      "prop": "position",
+      "seconds": 0.53333,
+      "from": [
+        -3.884000301361084,
+        0.3240000009536743,
+        -0.2863333225250244
+      ],
+      "to": [
+        -4.254000186920166,
+        0.3240000009536743,
+        -0.2863333225250244
+      ]
+    },
+    "Stool_A_Deploy": {
+      "node": "Stool_A",
+      "prop": "position",
+      "seconds": 0.66667,
+      "from": [
+        2.190000057220459,
+        0,
+        3.430999994277954
+      ],
+      "to": [
+        2.190000057220459,
+        0,
+        2.430000066757202
+      ]
+    },
+    "Stool_A_Stow": {
+      "node": "Stool_A",
+      "prop": "position",
+      "seconds": 0.66667,
+      "from": [
+        2.190000057220459,
+        0,
+        2.430000066757202
+      ],
+      "to": [
+        2.190000057220459,
+        0,
+        3.430999994277954
+      ]
+    },
+    "Stool_B_Deploy": {
+      "node": "Stool_B",
+      "prop": "position",
+      "seconds": 0.66667,
+      "from": [
+        3.509999990463257,
+        0,
+        3.430999994277954
+      ],
+      "to": [
+        3.509999990463257,
+        0,
+        2.430000066757202
+      ]
+    },
+    "Stool_B_Stow": {
+      "node": "Stool_B",
+      "prop": "position",
+      "seconds": 0.66667,
+      "from": [
+        3.509999990463257,
+        0,
+        2.430000066757202
+      ],
+      "to": [
+        3.509999990463257,
+        0,
+        3.430999994277954
+      ]
+    }
+  },
+  "dynamic": {
+    "Drawer_Window_L": [
+      -1.139,
+      -2.8875,
+      -0.021,
+      -1.87044
+    ],
+    "Drawer_Window_R": [
+      0.021,
+      -2.8875,
+      1.139,
+      -1.87044
+    ],
+    "Drawer_Sink_R": [
+      -2.6765,
+      -3.2425,
+      -2.0175,
+      -2.22544
+    ],
+    "Drawer_Sink_Lower": [
+      -2.6765,
+      -3.2425,
+      -2.0175,
+      -2.22544
+    ],
+    "Drawer_Prep": [
+      -4.7815,
+      -0.83133,
+      -3.76444,
+      0.25867
+    ],
+    "Drawer_Prep_Lower": [
+      -4.7815,
+      -0.83133,
+      -3.76444,
+      0.25867
+    ],
+    "Stool_A": [
+      1.75796,
+      1.99796,
+      2.62204,
+      3.86304
+    ],
+    "Stool_B": [
+      3.07796,
+      1.99796,
+      3.94204,
+      3.86304
+    ]
+  },
+  "stoolParkedZ": 3.431
+}
