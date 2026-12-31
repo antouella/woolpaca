@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "shafts": {
+    "maxBeams": 3, "opacity": 0.085, "color": "#FFD8A0", "smoothing": 7, "nearFade": 0.65
+  },
+  "artDirection": {
+    "day": {"keyColor": "#FFE1B5", "fillColor": "#B3C5DF", "windowGlow": "#FFF2D9"},
+    "sunset": {"keyColor": "#FFD0A1", "fillColor": "#B6AED1", "windowGlow": "#F6CFB4"},
+    "night": {"keyColor": "#F5D0A2", "fillColor": "#9EADC9", "windowGlow": "#879AB9"},
+    "keyToFillStartingRatio": 2.2,
+    "targetShaftOpacityRange": [0.04, 0.12]
+  },
+  "quality": {"high": "up to 3 shafts", "low": "one priority shaft", "off": "none"},
+  "notes": "Palette and ratio are starting points for existing environmental lights, not absolute Three.js light intensities. Resolve window anchors and sun direction in the active room. Never change approved character shaders or renderer exposure to achieve the palette."
+}
